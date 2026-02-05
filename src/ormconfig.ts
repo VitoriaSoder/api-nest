@@ -1,3 +1,4 @@
+//configuração do banco de dados
 import { DataSourceOptions } from 'typeorm';
 
 export const config: DataSourceOptions = {
